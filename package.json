@@ -54,7 +54,7 @@
     "chai": "^6.3.0",
     "chai-as-promised": "^8.0.2",
     "cross-env": "^10.1.0",
-    "eslint": "^4.19.1",
+    "eslint": "^10.16.0",
     "eslint-config-airbnb": "~17.1.1",
     "eslint-plugin-import": "^2.7.0",
     "eslint-plugin-jsx-a11y": "^6.0.2",
